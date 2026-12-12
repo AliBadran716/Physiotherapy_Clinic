@@ -1,4 +1,6 @@
 # Active Life Physiotherapy Clinic - ALPT
+
+> Team project, forked from [heshamtamer/Physiotherapy_Clinic](https://github.com/heshamtamer/Physiotherapy_Clinic).
 ![ALPT-IS](https://github.com/Muhannad159/Physiotherapy_Clinic/assets/104541242/b5104a01-afad-4d54-8c5d-6a75f4c26582)
 
 Welcome to the Active Life Physiotherapy Clinic. ALPT is a comprehensive information system designed to streamline the operations of the Active Life Physiotherapy Clinic, providing patients with easy access to services, contact information, registration, and appointment booking.
@@ -59,11 +61,11 @@ Active Life Physiotherapy Clinic (ALPT) stands out as a leader in the field of p
 
 ## Usage
 1. Clone this repository to your local machine.
-2. Set up a Supabase database instance and configure the connection details in the project.
-3. Deploy the website to a hosting platform of your choice.
-4. Access the website through a web browser to explore services, contact information, and appointment booking functionality.
-5. Register as a patient to access additional features such as appointment scheduling and session management.
+2. Set up a Supabase project and replace `supabaseUrl` and `supabaseKey` at the top of each `.js` file with your own project URL and **anon (public) key**. Never put a `service_role` key in browser code, because anyone who opens the page can read it and it bypasses row-level security.
+3. Serve the folder with any static server, for example `npx serve .`, then open `before_login/home.html`.
+4. Register as a patient to access additional features such as appointment scheduling and session management.
 
+The pages load the Supabase client from a CDN, so `npm install` is optional. The database design is in `ER_Model.pdf`.
 
 ## Contributors <a name = "Contributors"></a>
 
